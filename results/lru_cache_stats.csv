@@ -1,0 +1,2 @@
+queries,capacity,hits,misses,hit_rate_pct,total_ms
+1000,64,946,54,94.6,4.58

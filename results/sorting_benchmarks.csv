@@ -1,0 +1,3 @@
+n,insertion_ms,merge_ms,heap_ms,python_sorted_ms
+500,162.831,19.588,29.982,1.626
+661,243.158,23.766,40.117,1.619

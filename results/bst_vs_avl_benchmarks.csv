@@ -1,0 +1,4 @@
+n,bst_height,avl_height,bst_build_ms,avl_build_ms,bst_search_ms,avl_search_ms,avl_rotations
+200,70,7,1.77,1.95,0.00885,0.00095,63
+400,99,7,5.4,4.34,0.01628,0.00141,92
+661,136,8,10.42,7.53,0.02147,0.00112,128

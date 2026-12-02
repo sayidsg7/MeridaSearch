@@ -1,0 +1,2 @@
+n,build_ms,peak_memory_mb,bf_exact_ms,hash_exact_ms,pydict_exact_ms,bf_range_ms,avl_range_ms,bf_autocomplete_ms,trie_autocomplete_ms
+661,111.39,1.92,0.28958,0.00475,0.00034,0.54346,0.5436,11.95917,0.30379
