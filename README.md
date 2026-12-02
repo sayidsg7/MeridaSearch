@@ -6,7 +6,7 @@ Integrantes:
 - Jordana de Jesús Trujeque López
 - Manuel Martín Osalde Ortiz
 
-Motor de búsqueda y análisis implementado desde cero en Python para el catálogo de códigos postales de **Correos de México (SEPOMEX)**.
+Motor de búsqueda y análisis implementado desde cero en Python para el catálogo nacional de códigos postales de **Correos de México (SEPOMEX)** (`159,591` registros).
 
 > **Cumplimiento de librería estándar:** Ninguna estructura propia en `src/` utiliza `dict`, `set`, `deque`, `heapq` ni `.sort()`. La librería estándar de Python solo se usa como *baseline* de comparación en `benchmark.py`, para lectura de archivos (`html.parser`, `csv`), medición de tiempo/memoria (`time`, `tracemalloc`) y pruebas unitarias (`unittest`).
 
@@ -21,13 +21,14 @@ MeridaSearch/
 ├── README.md                    # Documentación e instrucciones de ejecución
 ├── AI_LOG.md                    # Apéndice de uso de herramientas de IA
 ├── data/
-│   └── CodigosPostales.xls      # Catálogo de códigos postales (Correos de México)
+│   ├── CPdescarga.txt           # Catálogo nacional oficial de Correos de México (159,591 filas)
+│   └── CodigosPostales.xls      # Subconjunto oficial de Mérida, Yucatán (661 filas)
 ├── src/
 │   ├── structures.py            # DynamicArray, HashTable, Stack, Queue, History, BatchQueue, LRUCache
 │   ├── trees.py                 # PostalBST (iterativo), PostalAVL (Booster), NeighborhoodTrie
 │   ├── sorting.py               # Insertion Sort, Merge Sort, Heap Sort, Multi-key, MinHeap Top-K
 │   ├── graph.py                 # PostalGraph (BFS N saltos + Dijkstra)
-│   └── engine.py                # Cargador (.xls HTML y .txt/.csv) + MeridaSearchEngine
+│   └── engine.py                # Cargador (.txt/.csv y .xls HTML) + MeridaSearchEngine
 ├── tests/
 │   └── test_meridasearch.py     # Pruebas unitarias (12 casos de prueba)
 └── results/                     # Tablas CSV y gráficas PNG generadas por benchmark.py
@@ -62,13 +63,13 @@ python -m unittest discover -s tests -v
 ```bash
 python main.py
 ```
-*(Para usar el catálogo nacional completo, coloca `CPdescarga.txt` o `.csv` dentro de `data/` o pásalo con `--data data/CPdescarga.txt`.)*
+*(Carga automáticamente `data/CPdescarga.txt`. Para probar con otro archivo, usa `python main.py --data ruta/al/archivo`.)*
 
 ### 3. Ejecutar benchmarks
 ```bash
 python benchmark.py
 ```
-Los resultados en formato `.csv` (y las gráficas `.png` si `matplotlib` está instalado) se guardan en `results/`.
+Los resultados en formato `.csv` y las gráficas `.png` (`n = 1,000 / 10,000 / 50,000 / 159,591`) se guardan en `results/`.
 
 ---
 
